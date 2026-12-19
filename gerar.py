@@ -6,12 +6,12 @@ import unicodedata
 from urllib.request import Request, urlopen
 
 FONTES = [
-    ("Pluto Brasil", "https://i.mjh.nz/PlutoTV/br.m3u8", False),
+    ("Pluto Brasil", "https://raw.githubusercontent.com/BuddyChewChew/pluto/main/pluto_br.m3u", False),
     ("Samsung Brasil", "https://i.mjh.nz/SamsungTVPlus/br.m3u8", False),
     ("Abertos Brasil", "https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8", False),
     ("Regionais Brasil", "https://iptv-org.github.io/iptv/countries/br.m3u", True),
 ]
-EPG = 'https://i.mjh.nz/PlutoTV/br.xml,https://i.mjh.nz/SamsungTVPlus/br.xml'
+EPG = 'https://raw.githubusercontent.com/matthuisman/i.mjh.nz/master/PlutoTV/br.xml'
 CATEGORIAS = {
     "news", "sports", "movies", "music", "kids", "religious",
     "entertainment", "general", "legislative", "education",
