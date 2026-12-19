@@ -413,7 +413,8 @@ def main():
                     tot["alternativos"] += 1
                 else:
                     tot["duplicados"] += 1
-                    # Mantém o registro prioritário, mas troca link do YouTube por stream direto.
+                    # Mantém o registro prioritário; o stream da outra fonte vira reserva na validação.
+                    original.setdefault("_alternativos", []).append(c)
                     if eh_youtube(original["url"]) and not eh_youtube(c["url"]):
                         original["url"], original["extras"] = c["url"], c["extras"]
                 continue
@@ -421,7 +422,7 @@ def main():
             info = catalogo.get(chave_id(c["attrs"].get("tvg-id")).split("@")[0]) or {}
             grupo_orig = c["attrs"].get("group-title", "")
             c["_cats"] = info.get("categories") or (
-                [grupo_orig] if grupo_orig and grupo_orig.lower() not in ("brazil", "brasil")
+                [grupo_orig] if grupo_orig and grupo_orig.lower() not in ("brazil", "brasil", "undefined")
                 and grupo_orig not in (f["grupo"] for f in FONTES) else [])
             lista.append(c)
             r["aceitos"] += 1
