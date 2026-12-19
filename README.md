@@ -4,7 +4,7 @@ Playlist M3U consolidada automaticamente com canais brasileiros e em português 
 
 ## Playlist para o Assisti (TV LG)
 
-https://dcmontalvao.github.io/iptv/nossa.m3u
+https://dcmontalvao.github.io/IPTV/nossa.m3u
 
 ## Fontes
 
