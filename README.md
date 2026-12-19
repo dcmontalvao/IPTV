@@ -4,11 +4,11 @@ Playlist M3U consolidada automaticamente com canais brasileiros e em português 
 
 ## Playlist para o Assisti (TV LG)
 
-https://dcmontalvao.github.io/IPTV/nossa.m3u
+https://raw.githubusercontent.com/dcmontalvao/IPTV/main/nossa.m3u
 
 ## Fontes
 
-1. [Pluto TV Brasil](https://i.mjh.nz/PlutoTV/br.m3u8) — EPG: [XML](https://i.mjh.nz/PlutoTV/br.xml)
+1. [Pluto TV Brasil](https://raw.githubusercontent.com/BuddyChewChew/pluto/main/pluto_br.m3u) — EPG: [XML](https://i.mjh.nz/PlutoTV/br.xml)
 2. [Samsung TV Plus Brasil](https://i.mjh.nz/SamsungTVPlus/br.m3u8) — EPG: [XML](https://i.mjh.nz/SamsungTVPlus/br.xml)
 3. [Free-TV Brasil](https://raw.githubusercontent.com/Free-TV/IPTV/master/playlists/playlist_brazil.m3u8)
 4. [iptv-org Brasil](https://iptv-org.github.io/iptv/countries/br.m3u) — somente as categorias permitidas.
