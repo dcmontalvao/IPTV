@@ -1,6 +1,6 @@
 # IPTV Brasil
 
-Playlist M3U consolidada automaticamente com canais brasileiros gratuitos e públicos, sem canais de Portugal.
+Playlist M3U consolidada automaticamente com canais brasileiros, sem canais de Portugal.
 
 ## Playlist para o Assisti (TV LG)
 
